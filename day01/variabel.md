@@ -1,0 +1,1 @@
+variabel merupakan tempat menyimpan sebuah data dari sebuah Syntax dan itu bisa menyimpan berupa angka serta dalam bentuk teks
